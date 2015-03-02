@@ -13,3 +13,4 @@
 * 5.1 ภาพรวมของระบบแต่ไม่ เจาะลึกเหมือน Scope 
 * 5.2 System context คือ diagram ที่แสดงภาพรวมของระบบว่าติดต่อกับส่วนไหนบ้าง External Internal อะไร
 * 5.3 Context diagram
+### 6. create fish bone
