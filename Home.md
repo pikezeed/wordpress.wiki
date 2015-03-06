@@ -1,3 +1,7 @@
+# Idea
+* What Where When Why Who
+***
+
 # Project Process
 ***
 
