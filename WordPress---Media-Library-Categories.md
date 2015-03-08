@@ -57,4 +57,5 @@
 	
 	`return $html;`
 `}`
+
 5. enter to index.php `<?php echo display_images_from_media_library();?>`
