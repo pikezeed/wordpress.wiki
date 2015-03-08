@@ -13,7 +13,7 @@
 
 ## Solution 2
 1. create functions.php in theme
-2. add code follow in page https://wordpress.org/plugins/wp-media-library-categories/faq/
-3. add code follow in 
+2. add code follow in page [this link](https://wordpress.org/plugins/wp-media-library-categories/faq/)
+3. add code follow in [this link](http://image.ohozaa.com/view2/ycKZybzoQYWopwln)
 4.and then
 5. enter to index.php
