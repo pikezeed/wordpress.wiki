@@ -40,3 +40,20 @@
     `}`
     `return $images;`
 `}`
+4.and then
+`function display_images_from_media_library() {`
+
+	`$imgs = get_images_from_media_library();`
+	`$html = '<div id="media-gallery">';`
+	
+	`foreach($imgs as $img) {`
+	
+		`$html .= '<img src="' . $img . '" alt="" />';`
+	
+	`}`
+	
+	`$html .= '</div>';`
+	
+	`return $html;`
+
+`}`
