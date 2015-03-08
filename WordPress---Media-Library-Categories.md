@@ -13,5 +13,7 @@
 
 ## Solution 2
 1. create functions.php in theme
-2. add code `add_filter( 'wpmediacategory_taxonomy', function(){ return 'category_media'; } ); //requires PHP 5.3 or newer`
+2. add code `add_filter( 'wpmediacategory_taxonomy', 
+                          function(){ return 'category_media'; } 
+                       ); //requires PHP 5.3 or newer`
 3. add code
