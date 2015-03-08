@@ -28,17 +28,12 @@
                   `'field' => 'slug',`
                   `'terms' => array('test-cat')`
                 `),`
-
         `),`
         `'post_status' => 'inherit'`
-       
-
     `);`
     `$query_images = new WP_Query( $args );`
     `print_r($query_images->posts);`
-`//     print_r($query_images->);`
     `$images = array();`
-    
     `foreach ( $query_images->posts as $image) {`
         `$images[]= $image->guid;`
     `}`
