@@ -17,7 +17,7 @@
                           function(){ return 'category_media'; } 
                        ); //requires PHP 5.3 or newer`
 3. add code 
-`function get_images_from_media_library() {
+function get_images_from_media_library() {
     $args = array(
         'post_type' => 'attachment',
         'post_mime_type' =>'image',
@@ -28,19 +28,15 @@
                   'field' => 'slug',
                   'terms' => array('test-cat')
                 ),
-
         ),
         'post_status' => 'inherit'
-       
-
     );
     $query_images = new WP_Query( $args );
     print_r($query_images->posts);
-//     print_r($query_images->);
     $images = array();
     
     foreach ( $query_images->posts as $image) {
         $images[]= $image->guid;
     }
     return $images;
-}`
+}
