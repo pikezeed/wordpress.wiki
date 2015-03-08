@@ -40,6 +40,7 @@
     `}`
     `return $images;`
 `}`
+
 4.and then
 `function display_images_from_media_library() {`
 
