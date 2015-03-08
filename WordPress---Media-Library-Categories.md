@@ -16,7 +16,7 @@
 2. add code |||| **add_filter( 'wpmediacategory_taxonomy',
                           function(){ return 'category_media'; }
                        ); //requires PHP 5.3 or newer** ||||
-3. add code |||| function get_images_from_media_library() {
+3. add code |||| **function get_images_from_media_library() {
     $args = array(
         'post_type' => 'attachment',
         'post_mime_type' =>'image',
@@ -37,7 +37,7 @@
         $images[]= $image->guid;
     }
     return $images;
-} ||||
+}** ||||
 
 4.and then
 `function display_images_from_media_library() {`
